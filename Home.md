@@ -5,14 +5,13 @@ document: {
   id: xxxxx,
   files: ['1.pdf', '2.pdf'],
   status: 'pending',
-  sender: {
-    email: 'abc@xyz.com',
-    fullName: 'abc xyz',
-  },
+  senderId: user.uid,
   contacts: [{email: '', fullName: ''}, {email: '', fullName: ''}],
   subject: '',
   message: '',
 }
+
+
 ```
 
 Contact
