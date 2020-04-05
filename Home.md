@@ -1,6 +1,6 @@
 Document
 - id
-- file
+- files (multiple files per document)
 - status
 - sender (current user)
 - has_many contacts
