@@ -1,11 +1,19 @@
 Document
-- id
-- files (multiple files per document)
-- status
-- sender (current user)
-- has_many contacts
-- subject
-- message
+
+```
+document: {
+  id: xxxxx,
+  files: ['1.pdf', '2.pdf'],
+  status: 'pending',
+  sender: {
+    email: 'abc@xyz.com',
+    fullName: 'abc xyz',
+  },
+  contacts: [{email: '', fullName: ''}, {email: '', fullName: ''}],
+  subject: '',
+  message: '',
+}
+```
 
 Contact
 - id
